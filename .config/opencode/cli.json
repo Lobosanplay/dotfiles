@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "system",
+    "mode": "dark"
+  },
+  "animations": true,
+  "session": {
+    "sidebar": "hide",
+    "scrollbar": false,
+    "submit_scroll": "bottom",
+    "thinking": "hide"
+  },
+  "tabs": {
+    "mode": "off",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "diffs": {
+    "view": "auto"
+  },
+  "scroll": {
+    "speed": 3,
+    "acceleration": false
+  }
+}

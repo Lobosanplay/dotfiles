@@ -3,7 +3,7 @@ set -euo pipefail
 
 repo_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 config_root="${XDG_CONFIG_HOME:-$HOME/.config}"
-apps=(gtk-3.0 gtk-4.0 kitty matugen niri systemd)
+apps=(gtk-3.0 gtk-4.0 kitty matugen niri opencode systemd)
 
 mkdir -p "$config_root"
 

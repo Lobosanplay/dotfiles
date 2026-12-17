@@ -22,6 +22,7 @@ dotfiles/
 │   ├── kitty/
 │   ├── matugen/
 │   ├── niri/
+│   ├── opencode/
 │   └── systemd/
 ├── dms/
 ├── scripts/
